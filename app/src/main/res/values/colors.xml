@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="base_color">#5bab84</color>
+    <color name="bg_color">#FAFAFA</color>
+    <color name="icon_bg">#f4f4f4</color>
+    <color name="pill_border">#FFE0E7E3</color>
+    <color name="button_color">#4aa46c</color>
+    <color name="text_primary">#FF1E1E1E</color>
+    <color name="text_secondary">#FF5F6368</color>
+    <color name="button_text">#626768</color>
+</resources>
